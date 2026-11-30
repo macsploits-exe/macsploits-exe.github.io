@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://macspliot78.github.io/macsploit-executor.github.io/sitemap.xml
+Sitemap: https://macsploits-exe.github.io/sitemap.xml
